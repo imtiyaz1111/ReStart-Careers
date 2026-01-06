@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReStart Careers</title>
+    <link rel="stylesheet" href="css/style.css">
+     <!-- Bootstrap CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="rc-navbar">
+  <div class="rc-nav-wrap">
+
+    <!-- BRAND -->
+    <div class="rc-brand">
+      <img src="image/ReStartCareers.png" alt="ReStart Careers">
+    </div>
+
+    <!-- NAV -->
+    <nav class="rc-nav-menu" id="rcNavMenu">
+      <a href="#home" class="rc-nav-link active">Home</a>
+      <a href="#opportunity" class="rc-nav-link">Opportunity</a>
+      <a href="#who" class="rc-nav-link">Who Can Apply</a>
+      <a href="#contact" class="rc-nav-link">Contact</a>
+    </nav>
+
+    <!-- CTA -->
+    <div class="rc-nav-cta">
+      <a href="tel:+919999999999" class="rc-btn-outline">
+        <i class="bi bi-telephone"></i> Call
+      </a>
+      <button class="rc-btn-primary" onclick="openRcPopup()">
+        Apply Now
+      </button>
+    </div>
+
+    <!-- MOBILE TOGGLE -->
+    <div class="rc-menu-toggle" id="rcMenuToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+</header>
+
+
+<!-- ================= HERO ================= -->
+<section class="rc-hero" id="home">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- CONTENT -->
+      <div class="col-lg-6">
+        <div class="rc-hero-content">
+
+          <div class="rc-hero-badge">
+            <i class="bi bi-people-fill"></i>
+            <span>1000+ People Already Joined</span>
+          </div>
+
+          <h1>
+            A Trusted Platform for<br>
+            <span>Second Career Opportunities</span><br>
+            for Retired & Homemakers
+          </h1>
+
+          <p>
+            ReStart Careers helps you build a secure and flexible income
+            with expert guidance, zero pressure, and complete support.
+          </p>
+
+          <div class="rc-hero-actions">
+            <button class="rc-btn-primary" onclick="openRcPopup()">
+              Apply Now
+            </button>
+            <a href="tel:+919999999999" class="rc-btn-outline">
+              <i class="bi bi-telephone"></i> Call Now
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- IMAGE -->
+      <div class="col-lg-6 text-center">
+        <div class="rc-hero-image-wrap">
+          <img src="image/hero-img.png" class="rc-hero-img" alt="Second Career Opportunity">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= SECOND CAREER ================= -->
+<section class="rc-career" id="opportunity">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- IMAGE -->
+      <div class="col-lg-6 text-center">
+        <div class="rc-career-image-wrap">
+          <img src="image/second-img.png" class="rc-career-img" alt="Second Career Opportunity">
+        </div>
+      </div>
+
+      <!-- CONTENT -->
+      <div class="col-lg-6">
+        <div class="rc-career-content">
+
+          <span class="rc-career-tag">
+            <i class="bi bi-briefcase-fill"></i> SECOND CAREER
+          </span>
+
+          <h2>
+            Start Your <span>Second Career</span><br>
+            with Confidence
+          </h2>
+
+          <p>
+            Discover flexible part-time opportunities designed for
+            retired professionals and homemakers, backed by training
+            and continuous support.
+          </p>
+
+          <ul class="rc-career-list">
+            <li><i class="bi bi-clock-history"></i> Flexible Working Hours</li>
+            <li><i class="bi bi-house-check"></i> Work From Home Options</li>
+            <li><i class="bi bi-person-check"></i> No Age Barrier</li>
+          </ul>
+
+          <button class="rc-btn-primary" onclick="openRcPopup()">
+            Apply Now
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= APPLY POPUP ================= -->
+<div class="rc-popup" id="rcPopup">
+  <div class="rc-popup-box">
+
+    <button class="rc-popup-close" onclick="closeRcPopup()">×</button>
+
+    <h4>Request a Call Back</h4>
+
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="tel" placeholder="Mobile Number" required>
+      <input type="text" placeholder="City">
+
+      <select required>
+        <option value="">You Are</option>
+        <option>Retired Professional</option>
+        <option>Housewife</option>
+        <option>Working Professional</option>
+      </select>
+
+      <button type="submit" class="rc-btn-primary w-100">Submit</button>
+    </form>
+
+  </div>
+</div>
+
+<!-- ================= WHO CAN APPLY ================= -->
+<section class="apply-section" id="who">
+    <div class="container">
+
+        <!-- SECTION HEADING -->
+        <div class="section-header text-center mb-5">
+            <span class="section-tag">ELIGIBILITY</span>
+            <h2>Who Can <span>Apply</span></h2>
+            <p>
+                Our flexible opportunities are designed for individuals
+                looking to build a stable second income with confidence.
+            </p>
+        </div>
+
+        <!-- CARDS -->
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6">
+                <div class="apply-card">
+                    <div class="apply-icon">🧓</div>
+                    <h5>Retired Professionals</h5>
+                    <p>
+                        Government or private retirees seeking
+                        meaningful part-time engagement.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="apply-card">
+                    <div class="apply-icon">🏠</div>
+                    <h5>Housewives</h5>
+                    <p>
+                        Women who want flexible work-from-home
+                        income opportunities.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="apply-card">
+                    <div class="apply-icon">🧑‍💼</div>
+                    <h5>Working Professionals</h5>
+                    <p>
+                        Employees looking for additional
+                        income alongside their job.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="apply-card">
+                    <div class="apply-icon">🎓</div>
+                    <h5>Fresh Learners</h5>
+                    <p>
+                        Individuals eager to learn financial skills
+                        with full training support.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section class="why-section" id="why">
+    <div class="container">
+
+        <!-- SECTION HEADER -->
+        <div class="section-header text-center mb-5">
+            <span class="section-tag">WHY US</span>
+            <h2>Why Choose <span>ReStart Careers</span></h2>
+            <p>
+                We focus on trust, flexibility, and long-term income opportunities
+                designed specially for second career seekers.
+            </p>
+        </div>
+
+        <!-- FEATURES -->
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6">
+                <div class="why-card">
+                    <div class="why-icon">🤝</div>
+                    <h5>Trusted Guidance</h5>
+                    <p>
+                        Work with experienced financial consultants
+                        who guide you at every step.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="why-card">
+                    <div class="why-icon">⏱️</div>
+                    <h5>Flexible Working</h5>
+                    <p>
+                        Choose your own working hours
+                        without pressure or targets.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="why-card">
+                    <div class="why-icon">🎓</div>
+                    <h5>Training Provided</h5>
+                    <p>
+                        No prior experience required.
+                        Complete training and ongoing support.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="why-card">
+                    <div class="why-icon">💰</div>
+                    <h5>Income Potential</h5>
+                    <p>
+                        Build a steady additional income
+                        through performance-based earnings.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="how-section" id="how">
+    <div class="container">
+
+        <!-- SECTION HEADER -->
+        <div class="section-header text-center mb-5">
+            <span class="section-tag">PROCESS</span>
+            <h2>How It <span>Works</span></h2>
+            <p>
+                Start your second career journey in just a few
+                simple and guided steps.
+            </p>
+        </div>
+
+        <!-- STEPS -->
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6">
+                <div class="how-card">
+                    <div class="step-number">01</div>
+                    <h5>Apply Online</h5>
+                    <p>
+                        Fill out the inquiry form or contact us
+                        directly to show your interest.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="how-card">
+                    <div class="step-number">02</div>
+                    <h5>Get a Call</h5>
+                    <p>
+                        Our advisor will connect with you to
+                        understand your background and goals.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="how-card">
+                    <div class="step-number">03</div>
+                    <h5>Training & Support</h5>
+                    <p>
+                        Receive structured training and ongoing
+                        guidance from experienced professionals.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="how-card">
+                    <div class="step-number">04</div>
+                    <h5>Start Earning</h5>
+                    <p>
+                        Begin working flexibly and earn income
+                        based on your performance.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= APPLY NOW SECTION ================= -->
+<section class="inquiry-section" id="contact">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- LEFT CONTENT -->
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <div class="inquiry-content">
+                    <span class="section-tag">APPLY NOW</span>
+                    <h2>
+                        Start Your <span>Second Career</span> Today
+                    </h2>
+                    <p>
+                        Fill in your details and our expert advisor will
+                        contact you to guide you through the opportunity.
+                        No obligation. No pressure.
+                    </p>
+
+                    <ul class="inquiry-points">
+                        <li>✔ 100% Guidance & Support</li>
+                        <li>✔ Flexible & Part-Time</li>
+                        <li>✔ Suitable for Retired & Homemakers</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- RIGHT FORM -->
+            <div class="col-lg-6">
+                <div class="inquiry-form-box">
+                    <h4>Request a Call Back</h4>
+
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Full Name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="tel" class="form-control" placeholder="Mobile Number" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="City">
+                        </div>
+
+                        <div class="mb-3">
+                            <select class="form-select" required>
+                                <option value="">You Are</option>
+                                <option>Retired Professional</option>
+                                <option>Housewife</option>
+                                <option>Working Professional</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            Submit Inquiry
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer-section">
+    <div class="container">
+
+        <div class="row">
+
+            <!-- BRAND INFO -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="footer-brand">
+                    <img src="image/ReStartCareers.png" alt="ReStart Careers Logo">
+                    <p>
+                        ReStart Careers helps retired professionals,
+                        homemakers, and working individuals start
+                        a secure and flexible second career.
+                    </p>
+                </div>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h5 class="footer-title">Quick Links</h5>
+                <ul class="footer-links">
+                    <li><a href="#opportunity">Opportunity</a></li>
+                    <li><a href="#who">Who Can Apply</a></li>
+                    <li><a href="#how">How It Works</a></li>
+                    <li><a href="#contact">Apply Now</a></li>
+                </ul>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="col-lg-4 col-md-12">
+                <h5 class="footer-title">Contact Us</h5>
+                <ul class="footer-contact">
+                    <li>📞 <a href="tel:+919999999999">+91 99999 99999</a></li>
+                    <li>💬 <a href="https://wa.me/919999999999" target="_blank">WhatsApp Chat</a></li>
+                    <li>📍 India</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="footer-bottom text-center">
+            <p>
+                © 2026 ReStart Careers. All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
